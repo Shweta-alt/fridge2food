@@ -1,0 +1,6 @@
+{
+  "name": "Fridge2Food",
+  "description": "Aaj Kya Banau? Smart recipe discovery platform using ingredients available in your kitchen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
